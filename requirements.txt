@@ -1,0 +1,6 @@
+langgraph
+langgraph-checkpoint
+langgraph.checkpoint.postgres
+langchain-ollama
+psycopg[binary]
+requests
